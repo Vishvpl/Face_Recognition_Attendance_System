@@ -1,0 +1,42 @@
+# Windows-specific requirements for Face Recognition Attendance System
+# Python 3.9 recommended (3.8-3.10 supported)
+
+# Core dependencies
+numpy==1.24.3  # Compatible with Python 3.9-3.11
+opencv-python==4.9.0.80
+Pillow==10.4.0
+pandas==2.2.2
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.9
+
+# Database
+SQLAlchemy==2.0.32
+alembic==1.13.2
+
+# Security
+bcrypt==4.1.3
+PyJWT==2.9.0
+python-dotenv==1.0.1
+
+# Reporting
+reportlab==4.2.2
+openpyxl==3.1.5
+matplotlib==3.9.0
+
+# Testing
+pytest==8.3.2
+
+# Face Recognition - Install these in order
+# Option 1: Pre-built wheel (faster, recommended)
+# Download wheel from: https://github.com/z-mahmud22/Dlib_Windows_Python3.x
+# Then: pip install dlib-19.24.1-cp39-cp39-win_amd64.whl
+
+# Option 2: Build from source (requires Visual C++)
+cmake==3.27.0
+dlib==19.24.4  # Will compile from source
+
+# Option 3: Use dlib-binary (if available for your Python version)
+# dlib-binary==19.24.99  # Uncomment if available
